@@ -5,7 +5,7 @@
 
 ---
 
-## ✨ Tính năng nổi bật (v10.9)
+## ✨ Tính năng nổi bật (v11)
 
 * 🎯 **Không trùng lặp lối tắt Start Menu:** Cố định tệp nhị phân tại `/usr/bin/zalo.bin` (ngoài vùng quét của AppImageLauncher), đảm bảo Start Menu chỉ có **1 icon Zalo duy nhất**.
 * 🔔 **Tự động khởi động ẩn xuống System Tray:** Tạo duy nhất 1 mục `Zalo (System Tray)` trong Autostart để tự mở ngầm khi khởi động máy mà không bật cửa sổ làm phiền.
