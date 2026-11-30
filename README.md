@@ -1,4 +1,4 @@
-# 🚀 Zalo Linux Installer & Cleanup Helper (v10.9)
+# 🚀 Zalo Linux Installer & Cleanup Helper (v11)
 
 
 > **Công cụ tự động hóa cài đặt, tối ưu hiển thị & khay hệ thống (System Tray), tự động khởi động ẩn cùng máy và dọn dẹp Zalo triệt để trên BigLinux / Manjaro / Arch Linux.**
@@ -28,4 +28,4 @@ chmod +x zalo.sh && bash zalo.sh
 * Chọn **`(1)`** để cài đặt và cấu hình tự động.
 * Chọn **`(2)`** để đóng Zalo và gỡ bỏ hoàn toàn khỏi hệ thống.
 
-https://github.com/dinoking-iot/install-Zalo/releases/tag/installZaloV10.9
+https://github.com/dinoking-iot/install-Zalo/releases/tag/installZaloV11
