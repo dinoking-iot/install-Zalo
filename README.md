@@ -1,0 +1,2 @@
+# install-Zalo
+for linux
