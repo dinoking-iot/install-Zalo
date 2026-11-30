@@ -27,3 +27,5 @@ chmod +x zalo.sh && bash zalo.sh
 
 * Chọn **`(1)`** để cài đặt và cấu hình tự động.
 * Chọn **`(2)`** để đóng Zalo và gỡ bỏ hoàn toàn khỏi hệ thống.
+
+https://github.com/dinoking-iot/install-Zalo/releases/tag/installZaloV10.9
