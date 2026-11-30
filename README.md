@@ -79,3 +79,7 @@ Khi khởi chạy, script sẽ tự động kiểm tra trạng thái Zalo trên 
 🤝 Đóng góp & Báo lỗi (Contributing)
 
 Mọi ý kiến đóng góp hoặc báo lỗi trên các môi trường Desktop khác nhau (KDE, GNOME, XFCE...) đều được hoan nghênh! Vui lòng mở Issue hoặc gửi Pull Request trực tiếp tại kho lưu trữ này.
+
+Download
+
+https://github.com/dinoking-iot/install-Zalo/releases/tag/installZaloV10.3
