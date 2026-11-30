@@ -42,8 +42,8 @@ Cách 1: Cài đặt nhanh qua Terminal (Khuyên dùng)
 Mở Terminal và chạy lần lượt các lệnh sau bằng tài khoản người dùng bình thường (không dùng sudo):
 ```bash
 # 1. Tải mã nguồn về máy
-git clone https://github.com
-cd ten-repo
+git clone https://github.com/dinoking-iot
+cd install-Zalo
 
 # 2. Cấp quyền thực thi và chạy script
 chmod +x zalo.sh
@@ -81,5 +81,6 @@ Khi khởi chạy, script sẽ tự động kiểm tra trạng thái Zalo trên 
 Mọi ý kiến đóng góp hoặc báo lỗi trên các môi trường Desktop khác nhau (KDE, GNOME, XFCE...) đều được hoan nghênh! Vui lòng mở Issue hoặc gửi Pull Request trực tiếp tại kho lưu trữ này.
 
 Download
+
 
 https://github.com/dinoking-iot/install-Zalo/releases/tag/installZaloV10.3
