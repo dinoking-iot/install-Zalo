@@ -1,5 +1,5 @@
 
-🚀 Universal Linux App & Gaming Helper – Zalo Installer (v10.2)
+🚀 Universal Linux App & Gaming Helper – Zalo Installer (v10.3)
 
 Bộ công cụ tự động hóa cài đặt, tối ưu đồ họa và dọn dẹp Zalo hoàn chỉnh trên Linux (tối ưu riêng cho BigLinux, Manjaro, Arch Linux và người dùng mới).
 An automated Bash script to deploy, patch graphics compatibility, and cleanly uninstall Zalo on Arch-based Linux distributions.
