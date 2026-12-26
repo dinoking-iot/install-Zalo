@@ -32,11 +32,11 @@
 
 ---
 
-{div align="center"}
-  {a href="https://github.com/dinoking-iot/install-Zalo/releases/latest"}
-    {img src="https://img.shields.io/badge/DOWNLOAD_LATEST_SCRIPT-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Script" /}
-  {/a}
-{/div}
+<div align="center">
+  <a href="https://github.com/dinoking-iot/install-Zalo/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_SCRIPT-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Script" />
+  </a>
+</div>
 
 ## 🚀 Installation Guide / Hướng dẫn cài đặt
 
