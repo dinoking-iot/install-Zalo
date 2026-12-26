@@ -44,10 +44,11 @@
    ```bash
    git clone https://github.com/dinoking-iot/install-Zalo.git && cd install-Zalo
    
-2. Run Installer / Khởi chạy trình cài đặt: Make the script executable and run it without sudo: (Cấp quyền thực thi và chạy kịch bản không cần sudo:)bash
-chmod +x zalo.sh && bash zalo.sh
-Use code with caution.
-3. Select Action / Chọn thao tác: Press 1 to install and configure system tray autostart, or press 2 to close running processes and uninstall completely. (Chọn phím 1 để cài đặt và cấu hình tự khởi động ẩn, hoặc chọn phím 2 để tắt ứng dụng và gỡ bỏ hoàn toàn.)
+2. Run Installer / Khởi chạy trình cài đặt: Make the script executable and run it without sudo: (Cấp quyền thực thi và chạy kịch bản không cần sudo:)
+
+`chmod +x zalo.sh && bash zalo.sh`
+
+4. Select Action / Chọn thao tác: Press 1 to install and configure system tray autostart, or press 2 to close running processes and uninstall completely. (Chọn phím 1 để cài đặt và cấu hình tự khởi động ẩn, hoặc chọn phím 2 để tắt ứng dụng và gỡ bỏ hoàn toàn.)
    
   
 🤝 Community & Feedback / Cộng đồng & Phản hồi
