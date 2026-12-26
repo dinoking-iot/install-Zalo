@@ -1,31 +1,51 @@
-# 🚀 Zalo Linux Installer & Cleanup Helper (v11)
+<div align="center">
+  <h1>💬 install-Zalo</h1>
+  <p>
+    <img src="https://img.shields.io/badge/Platform-Arch_%7C_Manjaro_%7C_BigLinux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Platform" />
+    <img src="https://img.shields.io/badge/Desktop-KDE_Plasma_Wayland%2FX11-1D99F3?style=for-the-badge&logo=kde&logoColor=white" alt="Desktop" />
+    <img src="https://img.shields.io/badge/Version-v11-blue?style=for-the-badge" alt="Version" />
+    <img src="https://img.shields.io/badge/UI-Zenity_GUI_%2B_CLI-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="UI" />
+    <img src="https://img.shields.io/badge/Sudo-Not_Required-orange?style=for-the-badge" alt="Sudo" />
+  </p>
+</div>
 
-
-> **Công cụ tự động hóa cài đặt, tối ưu hiển thị & khay hệ thống (System Tray), tự động khởi động ẩn cùng máy và dọn dẹp Zalo triệt để trên BigLinux / Manjaro / Arch Linux.**
+> **EN:** An automated shell utility that installs, configures system tray behavior, and cleanly removes the Zalo messaging client on Arch-based Linux distributions.  
+> **VI:** Công cụ tự động hóa giúp cài đặt, tối ưu hoạt động trên khay hệ thống và gỡ bỏ triệt để ứng dụng nhắn tin Zalo trên các bản phân phối nhân Arch.
 
 ---
 
-## ✨ Tính năng nổi bật (v11)
+## 📊 Technical Specs / Thông số kỹ thuật
 
-* 🎯 **Không trùng lặp lối tắt Start Menu:** Cố định tệp nhị phân tại `/usr/bin/zalo.bin` (ngoài vùng quét của AppImageLauncher), đảm bảo Start Menu chỉ có **1 icon Zalo duy nhất**.
-* 🔔 **Tự động khởi động ẩn xuống System Tray:** Tạo duy nhất 1 mục `Zalo (System Tray)` trong Autostart để tự mở ngầm khi khởi động máy mà không bật cửa sổ làm phiền.
-* 🎨 **Tương thích KDE Plasma (Wayland & X11):** Khai báo `XDG_CURRENT_DESKTOP` và `--ozone-platform-hint=auto` giúp thu nhỏ mượt mà xuống khay hệ thống.
-* 🖥️ **Giao diện kép (GUI + CLI):** Tự động mở cửa sổ đồ họa **Zenity** khi nhấp đúp chuột, hoặc hiển thị thanh tiến trình màu sắc khi chạy qua Terminal.
-* 🛑 **Gỡ cài đặt tận gốc:** Tự động đóng toàn bộ tiến trình Zalo chạy ngầm dưới System Tray trước khi gỡ gói AUR, xóa Autostart và làm mới Start Menu.
+- **Target Systems / Hệ điều hành:** Arch Linux, Manjaro, and BigLinux *(Hỗ trợ các bản phân phối nhân Arch như Manjaro và BigLinux)*
+- **Display Servers / Môi trường hiển thị:** KDE Plasma on both Wayland and X11 *(Tương thích mượt mà cả Wayland và X11 trên KDE Plasma)*
+- **Execution Mode / Chế độ giao diện:** Zenity GUI on double-click or colored CLI progress bar *(Cửa sổ đồ họa Zenity khi nhấp đúp hoặc thanh tiến trình màu trên Terminal)*
+- **User Privilege / Quyền thực thi:** Standard user account only, no sudo *(Chạy bằng tài khoản người dùng bình thường, không dùng sudo)*
 
 ---
 
-## 📥 Hướng dẫn cài đặt & Sử dụng
+## ✨ Key Highlights / Điểm nổi bật
 
-Mở Terminal bằng **tài khoản người dùng bình thường** *(không dùng `sudo`)* và chạy:
+- **Single Menu Icon / Không trùng lặp biểu tượng:** Places the binary outside AppImage scanner folders so your application launcher displays only one clean entry. *(Đặt tệp thực thi ngoài vùng quét của AppImageLauncher giúp Start Menu chỉ hiện duy nhất một lối tắt.)*
+- **Silent Tray Startup / Khởi động ẩn xuống khay:** Registers a single autostart entry that launches the app minimized in the background without popping up windows at login. *(Tạo một mục tự khởi động duy nhất giúp ứng dụng chạy ngầm dưới khay hệ thống mà không bật cửa sổ làm phiền.)*
+- **Plasma Integration / Tương thích sâu KDE Plasma:** Sets desktop environment flags automatically so closing the main window minimizes smoothly to the system tray. *(Tự động khai báo biến môi trường hiển thị giúp việc thu nhỏ cửa sổ xuống khay hệ thống hoạt động trơn tru.)*
+- **Complete Uninstallation / Gỡ bỏ tận gốc:** Terminates all background processes before removing installed packages, startup entries, and cached menu shortcuts. *(Dừng toàn bộ tiến trình chạy ngầm trước khi xóa gói cài đặt, mục tự khởi động và làm mới danh sách ứng dụng.)*
 
-```bash
-git clone https://github.com/dinoking-iot/
-cd install-Zalo
+---
+
+## 🚀 Installation Guide / Hướng dẫn cài đặt
+
+1. **Download Package / Tải gói cài đặt:** Grab the latest `zalo.sh` script from the **Releases** section on the right sidebar, or clone the repository using a normal user account: *(Tải tệp `zalo.sh` mới nhất ở mục Releases phía cột bên phải, hoặc sao chép mã nguồn bằng tài khoản người dùng thường:)*
+   ```bash
+   git clone https://github.com/dinoking-iot/install-Zalo.git && cd install-Zalo
+   
+2. Run Installer / Khởi chạy trình cài đặt: Make the script executable and run it without sudo: (Cấp quyền thực thi và chạy kịch bản không cần sudo:)bash
 chmod +x zalo.sh && bash zalo.sh
-```
+Use code with caution.
+3. Select Action / Chọn thao tác: Press 1 to install and configure system tray autostart, or press 2 to close running processes and uninstall completely. (Chọn phím 1 để cài đặt và cấu hình tự khởi động ẩn, hoặc chọn phím 2 để tắt ứng dụng và gỡ bỏ hoàn toàn.)
+   
+  
+🤝 Community & Feedback / Cộng đồng & Phản hồi
 
-* Chọn **`(1)`** để cài đặt và cấu hình tự động.
-* Chọn **`(2)`** để đóng Zalo và gỡ bỏ hoàn toàn khỏi hệ thống.
-
-https://github.com/dinoking-iot/install-Zalo/releases/tag/installZaloV11
+• Developer / Tác giả: dinoking
+• Issue Reports / Báo cáo sự cố: Share your distro version and desktop environment details on GitHub Issues or with the community at facebook.com. (Gửi thông tin phiên bản hệ điều hành và giao diện đang dùng tại mục GitHub Issues hoặc nhóm hỗ trợ trên Facebook.)
+If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
