@@ -56,5 +56,7 @@
 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
 • Developer / Tác giả: dinoking
-• Issue Reports / Báo cáo sự cố: Share your distro version and desktop environment details on GitHub Issues or with the community at facebook.com. (Gửi thông tin phiên bản hệ điều hành và giao diện đang dùng tại mục GitHub Issues hoặc nhóm hỗ trợ trên Facebook.)
+
+• Issue Reports / Báo cáo sự cố: Share your distro version and desktop environment details on GitHub Issues or with the community at facebook.com/biglinuxviet. (Gửi thông tin phiên bản hệ điều hành và giao diện đang dùng tại mục GitHub Issues hoặc nhóm hỗ trợ trên Facebook.)
+
 If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
