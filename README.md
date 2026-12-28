@@ -3,7 +3,7 @@
   <p>
     <img src="https://img.shields.io/badge/Platform-Arch_%7C_Manjaro_%7C_BigLinux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Platform" />
     <img src="https://img.shields.io/badge/Desktop-KDE_Plasma_Wayland%2FX11-1D99F3?style=for-the-badge&logo=kde&logoColor=white" alt="Desktop" />
-    <img src="https://img.shields.io/badge/Version-v11-blue?style=for-the-badge" alt="Version" />
+    <img src="https://img.shields.io/github/v/release/dinoking-iot/install-zalo?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />
     <img src="https://img.shields.io/badge/UI-Zenity_GUI_%2B_CLI-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="UI" />
     <img src="https://img.shields.io/badge/Sudo-Not_Required-orange?style=for-the-badge" alt="Sudo" />
   </p>
@@ -37,6 +37,8 @@
     <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_SCRIPT-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Script" />
   </a>
 </div>
+
+---
 
 ## 🚀 Installation Guide / Hướng dẫn cài đặt
 
